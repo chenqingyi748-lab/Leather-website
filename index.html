@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>淬鍊工藝｜手工復古皮雕訂製作品集</title>
+    <!-- 引入高質感襯線字體與黑體 -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">淬鍊工藝<span>.Leather</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">首頁</a></li>
+                <li><a href="#craft">工藝細節</a></li>
+                <li><a href="#portfolio">精選作品</a></li>
+                <li><a href="#shop">限定販售</a></li>
+                <li><a href="#faq">訂製須知</a></li>
+                <li><a href="#checkout" class="nav-cta">立即訂製</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. 職人主視覺 -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>每一道刀鋒，<br><span>都是時間的刻痕。</span></h1>
+            <p>手作復古皮雕訂製，用時間沉澱出的指尖藝術。</p>
+            <a href="#shop" class="btn-primary">探索職人工藝</a>
+        </div>
+    </section>
+
+    <!-- 2. 職人故事與工藝細節 -->
+    <section id="craft" class="craft-section">
+        <h2 class="section-title">職人工序</h2>
+        <div class="craft-container">
+            <div class="craft-steps">
+                <div class="step-card">
+                    <h3>01. 選皮</h3>
+                    <p>嚴選義大利頂級植鞣革，保留皮革天然毛孔與溫潤手感，隨時間展現獨特養色變化。</p>
+                </div>
+                <div class="step-card">
+                    <h3>02. 描繪</h3>
+                    <p>將繁複的唐草紋或客製圖案，手工微距描繪至濕潤的皮革表面，精準掌握線條張力。</p>
+                </div>
+                <div class="step-card">
+                    <h3>03. 雕刻</h3>
+                    <p>運用數十種不同規格的旋轉刀與印花工具，手敲搥打出極具立體感的雕刻深淺層次。</p>
+                </div>
+                <div class="step-card">
+                    <h3>04. 染色</h3>
+                    <p>反覆手工疊加日本專業皮革染料，製造出如古董般、極具復古層次感的深淺藝術色澤。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 精選作品集 -->
+    <section id="portfolio" class="portfolio-section">
+        <h2 class="section-title">精選作品</h2>
+        <div class="portfolio-grid">
+            <!-- 作品 1 -->
+            <div class="portfolio-item" data-title="美式經典唐草紋長夾" data-desc="歷時 40 小時全手工雕刻，藤蔓與花卉線條流暢，搭配古銅金色邊緣渲染，展現極致華麗的美式復古感。" data-material="義大利特級植鞣牛皮 / 麻線手縫">
+                <div class="image-placeholder">【美式唐草紋長夾 照片】</div>
+                <div class="portfolio-info">
+                    <h3>美式經典唐草紋長夾</h3>
+                    <span>點擊查看理念</span>
+                </div>
+            </div>
+            <!-- 作品 2 -->
+            <div class="portfolio-item" data-title="日式浮世繪海浪皮夾" data-desc="挑戰皮革微雕極限，完美重現經典海浪波濤，層次細分，染色採用深邃湛藍與復古擦色技術。" data-material="日本櫪木鞍革 / 邊緣手工封邊">
+                <div class="image-placeholder">【日式浮世繪皮夾 照片】</div>
+                <div class="portfolio-info">
+                    <h3>日式浮世繪海浪皮夾</h3>
+                    <span>點擊查看理念</span>
+                </div>
+            </div>
+            <!-- 作品 3 -->
+            <div class="portfolio-item" data-title="復古哈雷重機鑰匙包" data-desc="專為騎士設計，粗獷中帶有細緻粗線手縫，搭配純銅五金扣具，隨使用時間增添粗獷野性魅力。" data-material="阿根廷植鞣牛皮 / 經年變化有色植鞣">
+                <div class="image-placeholder">【復古重機鑰匙包 照片】</div>
+                <div class="portfolio-info">
+                    <h3>復古哈雷重機鑰匙包</h3>
+                    <span>點擊查看理念</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品彈窗燈箱 (Modal) -->
+    <div id="portfolio-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <h3 id="modal-title">作品名稱</h3>
+            <p id="modal-material" class="modal-material">材質說明</p>
+            <p id="modal-desc">詳細理念敘述...</p>
+        </div>
+    </div>
+
+    <!-- 4. 商品限定販售區 -->
+    <section id="shop" class="shop-section">
+        <h2 class="section-title">限定現貨與訂製</h2>
+        <div class="shop-grid">
+            <div class="product-card">
+                <div class="image-placeholder">【職人手工皮雕長夾 商品照】</div>
+                <div class="product-info">
+                    <h3>經典唐草紋手工長夾</h3>
+                    <p class="price">NT$ 8,800</p>
+                    <p class="spec">規格：卡片夾層*8 / 鈔票層*2 / 零錢拉鍊袋*1</p>
+                    <a href="#checkout" class="btn-buy" data-product="經典唐草紋手工長夾">立即客製訂製</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="image-placeholder">【復古雕刻鑰匙包 商品照】</div>
+                <div class="product-info">
+                    <h3>復古雕刻重機鑰匙包</h3>
+                    <p class="price">NT$ 2,680</p>
+                    <p class="spec">規格：六連純銅鑰匙扣 / 內側卡片夾層*1</p>
+                    <a href="#checkout" class="btn-buy" data-product="復古雕刻重機鑰匙包">立即客製訂製</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 信任背書與訂製須知 -->
+    <section id="faq" class="faq-section">
+        <h2 class="section-title">訂製須知 (FAQ)</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">手工皮雕的製作時間需要多久？</div>
+                <div class="faq-answer">
+                    <p>每件作品皆由職人獨自手工雕刻、縫製與染色。下單付款後，現貨商品約 3 個工作天出貨；客製化訂製商品依複雜度需要 14 至 21 個工作天，謝謝您的耐心等待。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">皮革表面有傷痕或紋路是正常的嗎？</div>
+                <div class="faq-answer">
+                    <p>是的。我們堅持使用天然植鞣皮革，牛隻在生長過程中留下的蚊蟲叮咬、打鬥傷疤或天然頸紋，皆是天然皮革的獨特印記，不屬於瑕疵範圍，這也是手作孤品的魅力所在。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">手工皮雕該如何保養與照顧？</div>
+                <div class="faq-answer">
+                    <p>最好的保養就是經常使用，皮膚的油脂會讓皮革越用越光亮、色澤越發沉穩。前幾個月請儘量避免碰水，若不慎淋雨，請用乾布擦拭後置於陰涼處陰乾，切勿使用吹風機或暴曬。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 一頁式結帳區 -->
+    <section id="checkout" class="checkout-section">
+        <h2 class="section-title">確認訂製意向</h2>
+        <div class="form-container">
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="product-select">選擇預訂商品 *</label>
+                    <select id="product-select" required>
+                        <option value="">-- 請選擇品項 --</option>
+                        <option value="經典唐草紋手工長夾">經典唐草紋手工長夾 (NT$ 8,800)</option>
+                        <option value="復古雕刻重機鑰匙包">復古雕刻重機鑰匙包 (NT$ 2,680)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="leather-color">皮革基礎色調 *</label>
+                    <select id="leather-color" required>
+                        <option value="復古焦糖棕">復古焦糖棕 (最推薦)</option>
+                        <option value="經典深古董褐">經典深古董褐</option>
+                        <option value="職人碳深黑">職人碳深黑</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="engraving">免費客製鋼印刻字內容 (限 10 碼英文字母/數字)</label>
+                    <input type="text" id="engraving" placeholder="例如：ALEX 1993" maxlength="10">
+                </div>
+                <div class="form-group">
+                    <label for="name">訂購人姓名 *</label>
+                    <input type="text" id="name" required placeholder="請填寫真實姓名">
+                </div>
+                <div class="form-group">
+                    <label for="phone">聯絡電話 *</label>
+                    <input type="tel" id="phone" required placeholder="例如：0912345678">
+                </div>
+                <div class="form-group">
+                    <label for="address">收件地址 (超商門市或宅配住址) *</label>
+                    <input type="text" id="address" required placeholder="請填寫完整地址或店名">
+                </div>
+                <button type="submit" class="btn-submit">送出訂製申請並下一步</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <p>&copy; 2026 淬鍊工藝 Leather Studio. All Rights Reserved.</p>
+        <p class="footer-hint">本網站為職人靜態展示頁，按下送出將模擬結帳流程。</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
